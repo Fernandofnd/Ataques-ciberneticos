@@ -1,3 +1,4 @@
+Projeto da aula de ataques ciberneticos no curso de cibersegurança na DIO. Este projeto é para entendermos como funciona alguns malware como ransoware e Keylogger, aprendemos como criar e como funciona para que saibamos como se prevenir desses ataques.
  Ransomware
 O ransomware é um tipo de malware que pode criptografar arquivos e impedir que o usuário tenha acesso aos seus próprios dados. Geralmente, os atacantes exigem um pagamento em troca da chave de descriptografia. Durante as aulas, foi apresentada uma simulação utilizando Python, demonstrando o processo de criptografia e posterior descriptografia de arquivos por meio de uma senha. O objetivo foi compreender como esse tipo de ameaça funciona e os riscos que pode representar.
 Foi utilizado para demonstração ferramentas como VScode e linguagem Phyton.
